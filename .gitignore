@@ -1,0 +1,35 @@
+# Environments & Secrets
+.env
+.venv/
+env/
+venv/
+ENV/
+*.pem
+*.key
+
+# Data and Reports (Confidential)
+data/
+reports/
+
+# Output and Log Files
+*.csv
+*.log
+*.png
+*.jpg
+*.jpeg
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
